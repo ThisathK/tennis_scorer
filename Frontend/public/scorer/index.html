@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tennisco scorer</title>
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/scorer/base.css">
+<link rel="stylesheet" href="../assets/css/scorer/setup.css">
+<link rel="stylesheet" href="../assets/css/scorer/play.css">
+<link rel="stylesheet" href="../assets/css/scorer/dialogs.css">
+</head>
+<body>
+
+<main id="setup">
+  <div class="top">
+    <div class="logo">TENNISCO</div>
+    <div class="conn" id="conn" role="status"><i></i><span id="connText">Looking for the scoring server</span><button type="button" id="retry" hidden>Try again</button></div>
+  </div>
+  <form id="form" autocomplete="off">
+    <div>
+      <h1>Set Up a <b>Match</b></h1>
+      <div class="players" role="group" aria-labelledby="who">
+        <div class="lab" id="who">Players and first serve</div>
+        <div class="player">
+          <label class="field"><small>Player one</small><input type="text" id="n1" maxlength="40" aria-label="Player one, name" placeholder="Player One"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#122857" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1-4.5L16.5 4a2 2 0 0 1 2.800 0l.7.7a2 2 0 0 1 0 2.800L8.500 19 4 20z"/><path d="M14 6.500l3.500 3.500"/></svg></label>
+          <label class="pick serve"><input type="radio" name="server" value="p1" checked aria-label="Player one serves first"><span><em class="yes">Serves first</em><em class="no">Give first serve</em></span></label>
+        </div>
+        <div class="player two-side">
+          <label class="field"><small>Player two</small><input type="text" id="n2" maxlength="40" aria-label="Player two, name" placeholder="Player Two"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#122857" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1-4.5L16.5 4a2 2 0 0 1 2.800 0l.7.7a2 2 0 0 1 0 2.800L8.500 19 4 20z"/><path d="M14 6.500l3.500 3.500"/></svg></label>
+          <label class="pick serve"><input type="radio" name="server" value="p2" aria-label="Player two serves first"><span><em class="yes">Serves first</em><em class="no">Give first serve</em></span></label>
+        </div>
+      </div>
+      <section id="recent" hidden><h2 class="lab">Pick up a match</h2><div id="recentList"></div></section>
+    </div>
+    <div>
+      <fieldset class="fmt"><legend>Format</legend><div class="formats" id="formats"></div></fieldset>
+      <fieldset class="deuce"><legend>At deuce</legend>
+        <div class="two">
+          <label class="pick"><input type="radio" name="ad" value="ad" checked><span><i>Advantage<em class="wide"> at deuce</em></i></span></label>
+          <label class="pick"><input type="radio" name="ad" value="noad"><span><i>Deciding point<em class="wide"> at deuce</em></i></span></label>
+        </div>
+      </fieldset>
+      <button class="go" id="go">Start Match</button>
+      <p class="err" id="setupErr" role="alert" hidden></p>
+    </div>
+  </form>
+</main>
+
+<main id="play" hidden>
+  <header class="board">
+    <div class="meta"><span class="logo">TENNISCO</span><span id="fmtName"></span></div>
+    <table aria-label="Sets"><tbody id="sets"></tbody></table>
+  </header>
+  <div class="courtbox" id="court">
+    <button class="half p1" type="button" data-p="p1"><span class="name"></span><span class="pts"></span><span class="hint">Tap to give the point</span></button>
+    <div class="net"><div class="call" id="call" role="status"></div></div>
+    <button class="half p2" type="button" data-p="p2"><span class="name"></span><span class="pts"></span><span class="hint">Tap to give the point</span></button>
+  </div>
+  <footer class="bar">
+    <button type="button" id="undo">Undo</button>
+    <button type="button" id="swap">Swap sides</button>
+    <div class="msg" id="msg" role="status"></div>
+    <div class="serving" id="serving"></div>
+    <button type="button" id="exit">New match</button>
+  </footer>
+</main>
+
+<dialog id="over" aria-labelledby="overT"><h2 id="overT">Game, Set, Match <b id="winner"></b></h2><p id="final"></p>
+  <div class="row"><button type="button" class="main" id="again">New match</button><button type="button" id="overUndo">Undo last point</button><button type="button" id="view">See scoreboard</button></div></dialog>
+<dialog id="leave" aria-labelledby="leaveT"><h2 id="leaveT">Leave this match?</h2><p>The score is kept. You can pick it up again from the setup screen.</p>
+  <div class="row"><button type="button" class="main" id="stay">Keep scoring</button><button type="button" id="goLeave">Leave match</button></div></dialog>
+
+<script type="module" src="../assets/js/scorer/main.js"></script>
+</body>
+</html>

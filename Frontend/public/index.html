@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tennisco home page</title>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body>
+<div class="page">
+
+<header class="site-header wrap">
+  <nav class="nav" aria-label="Main">
+    <a href="#documentation">Documentation</a>
+    <a href="scorer/">Start Scoring</a>
+    <a href="#formats">Formats</a>
+  </nav>
+  <div class="logo">TENNISCO</div>
+  <div class="acct">
+    <a href="#sign-in">Sign In</a>
+    <a class="btn" href="#sign-up">Sign Up</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="hero-frame">
+      <img src="assets/images/kids-rackets-up.jpg" alt="Seven children behind a tennis net, holding their rackets in the air">
+      <div class="hero-copy">
+        <h1>Tennis Scoring</h1>
+        <p>For the Community!</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sky">
+    <div class="feature sunday wrap">
+      <div class="feature-copy">
+        <h2 class="headline">From Your Average <span>Sunday Set</span></h2>
+        <p>Built primarily for your average community tennis tournament, keep score professionally and display it clean and elegantly with TENNISCO</p>
+        <a class="go" href="scorer/">Start a Set</a>
+      </div>
+      <img src="assets/images/sunday-set-handshake.jpg" alt="Four men shaking hands across the net after a doubles match">
+    </div>
+  </section>
+
+  <section>
+    <div class="feature pro wrap">
+      <img src="assets/images/night-session.jpg" alt="A night match in a full stadium, seen from behind the baseline">
+      <div class="feature-copy">
+        <h2 class="headline">To an All Out <span>Pro Match</span></h2>
+        <p>Not only can Tennisco be used for your average club match, but for a pro tournament or even an all out five set match. Built for club tournaments and more</p>
+        <a class="go" href="scorer/">Start a Match</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="formats" id="formats">
+    <div class="formats-inner wrap">
+      <h2><span>Any Format</span> At Your Fingertips</h2>
+      <div class="cards cards-large">
+        <article>
+          <img class="stadium" src="assets/images/stadium-day-match.jpg" alt="A packed stadium around a blue hard court during a day match">
+          <h3>Best of Five</h3>
+          <p>First to three sets. The long one, for finals and the biggest courts.</p>
+        </article>
+        <article>
+          <img class="singles" src="assets/images/singles-handshake.jpg" alt="Two players shaking hands at the net after a singles match">
+          <h3>Best of Three</h3>
+          <p>First to two sets. The standard for club and tournament singles.</p>
+        </article>
+      </div>
+      <div class="cards cards-small">
+        <article>
+          <img class="kids" src="assets/images/kids-tapping-rackets.jpg" alt="Two girls in orange shirts tapping rackets over the net">
+          <h3>Fast4</h3>
+          <p>First to four games, no-ad scoring. Quick sets that suit juniors.</p>
+        </article>
+        <article>
+          <img class="doubles" src="assets/images/doubles-rally.jpg" alt="A doubles rally, with two players at the net and two waiting across the court">
+          <h3>Doubles</h3>
+          <p>Two pairs, four servers. Play with advantage or sudden-death deuce.</p>
+        </article>
+        <article>
+          <img class="tie-break" src="assets/images/tie-break-scoreboard.jpg" alt="A courtside flip scoreboard showing a tie-break at six all">
+          <h3>Match Tie-Break</h3>
+          <p>First to ten points, two clear. Decides the match without a final set.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sky" id="score">
+    <div class="try wrap">
+      <div class="try-copy">
+        <h2 class="headline">One Tap for <span>Every Point</span></h2>
+        <p>Tap whoever won the point. Tennisco works out the games, sets, tie-breaks and whose serve it is. Try it on this scoreboard.</p>
+      </div>
+      <!-- Filled in and run by assets/js/home/scoreboard.js -->
+      <div class="try-board" id="scoreboard">
+        <div class="board">
+          <div class="board-status" data-status aria-live="polite"></div>
+          <div data-rows></div>
+        </div>
+        <div class="board-points">
+          <button class="btn" type="button" data-point="0">Point Player One</button>
+          <button class="btn" type="button" data-point="1">Point Player Two</button>
+        </div>
+        <div class="board-actions">
+          <button type="button" data-undo>Undo point</button>
+          <button type="button" data-reset>New match</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ready wrap">
+    <div class="ready-court">
+      <svg aria-hidden="true" viewBox="0 0 1316 560" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#2C4784" stroke-width="5"><path d="M330 -20 L60 600 M986 -20 L1256 600 M405 -20 L190 600 M911 -20 L1126 600 M377 60 H939 M658 -20 V60 M100 510 H1216 M658 510 V490"></path></svg>
+      <div class="ready-copy">
+        <h2 class="headline">Your Court Is <span>Ready</span></h2>
+        <div class="ready-actions">
+          <a class="go" href="#sign-up">Sign Up</a>
+          <a class="outline" href="scorer/">Start Scoring</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer wrap">
+  <div class="footer-logo">TENNISCO</div>
+  <nav aria-label="Footer">
+    <a href="#documentation">Documentation</a>
+    <a href="scorer/">Start Scoring</a>
+    <a href="#formats">Formats</a>
+    <a href="#sign-in">Sign In</a>
+  </nav>
+</footer>
+
+</div>
+<script type="module" src="assets/js/home/scoreboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+/* ---------- result & dialog ---------- */
+dialog{border:0;border-radius:36px;padding:clamp(28px,5vw,56px);width:min(680px,calc(100vw - 32px));background:var(--navy);color:#fff;text-align:center}
+dialog::backdrop{background:rgba(11,27,63,.75)}
+dialog h2{margin:0;font-size:clamp(20px,3vw,28px);font-weight:600;letter-spacing:-.04em;line-height:1.05}
+dialog h2 b{display:block;font-size:clamp(42px,8vw,80px);font-weight:800;letter-spacing:-.05em;color:var(--lime);overflow-wrap:anywhere;margin-top:6px}
+dialog p{margin:20px 0 32px;font-size:clamp(24px,4vw,34px);font-weight:700;font-variant-numeric:tabular-nums}
+#leave h2{font-size:clamp(26px,4vw,38px);font-weight:700}#leave p{font-size:19px;font-weight:500;line-height:1.4}
+.row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.row button{min-height:60px;padding:0 28px;border-radius:20px;font-size:20px;font-weight:700;background:#2C4784;color:#fff}
+.row .main{background:var(--lime);color:var(--navy)}
